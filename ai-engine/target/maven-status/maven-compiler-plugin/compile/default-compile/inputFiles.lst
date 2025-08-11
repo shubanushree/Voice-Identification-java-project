@@ -1,0 +1,8 @@
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\consumer\KafkaConsumerService.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\AiEngineApplication.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\model\SpeakerVector.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\service\EmbeddingService.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\producer\KafkaProducerService.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\utils\VoiceMatcher.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\utils\VectorUtils.java
+D:\java\voice-project\ai-engine\src\main\java\com\voiceai\ai_engine\repository\SpeakerVectorRepository.java
