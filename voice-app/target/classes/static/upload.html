@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voice Upload</title>
+</head>
+<body>
+  <h2>Upload Voice File (.wav)</h2>
+  <form method="POST" enctype="multipart/form-data" action="/api/voice/upload">
+    <input type="file" name="file" accept=".wav" required><br><br>
+    <button type="submit">Upload</button>
+  </form>
+</body>
+</html>

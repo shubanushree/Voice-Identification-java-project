@@ -1,0 +1,9 @@
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\config\FileStorageConfig.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\config\KafkaConsumerConfig.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\config\KafkaProducerConfig.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\controller\VoiceController.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\model\Data.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\model\Speaker.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\repository\SpeakerRepository.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\service\SpeakerService.java
+D:\java\voice-project\voice-app\src\main\java\com\voiceid\voice_app\VoiceAppApplication.java
